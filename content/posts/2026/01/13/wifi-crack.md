@@ -2,6 +2,7 @@
 date: "2026-01-13T00:00:00+08:00"
 toc: true
 title: "使用 Kali Linux 破解 Wi-Fi 密码"
+description: "介绍使用 Kali Linux 破解 Wi-Fi 密码的完整流程，包括开启监控模式、扫描无线网络、抓取握手包、解除认证攻击，以及用字典、掩码和显卡加速爆破。"
 tags:
     - Kali
     - Wi-Fi

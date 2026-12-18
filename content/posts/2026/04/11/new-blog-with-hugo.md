@@ -3,6 +3,7 @@ date: "2026-04-11T11:44:25+08:00"
 draft: false
 toc: true
 title: "用 Hugo 重构个人博客网站"
+description: "一年前用 Go 从零开发的博客存在 IPv6 访问不稳定、无 tag、无搜索、无评论等痛点，本文记录用 Hugo 重构博客的过程，涵盖 front matter 迁移、图片公式渲染、主题定制、giscus 评论、搜索与 Cloudflare 部署。"
 tags:
     - Hugo
     - 博客

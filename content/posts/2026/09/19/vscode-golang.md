@@ -2,6 +2,7 @@
 date: '2026-09-19T10:45:15+08:00'
 toc: true
 title: '使用 VS Code 同时管理多个 Golang 项目'
+description: '同时开发多个 Golang 微服务时，每个 VS Code 窗口都会启动独立的 gopls 进程，内存占用巨大。本文介绍如何启用 gopls 守护进程模式，让多个窗口共享同一个 gopls，将总体内存占用从 3G 降到 1.4G。'
 tags:
     - vscode
     - golang

@@ -2,6 +2,7 @@
 date: "2026-01-25T00:00:00+08:00"
 toc: true
 title: "COMFAST 定制版 newifi D2 路由器免拆刷机"
+description: "记录一台 COMFAST 定制版 newifi D2 路由器的免拆刷机经历：误刷 CF-N5 固件后变砖，通过配置备份文件破解 root 密码拿到 SSH，最终用 mtd write 刷入 breed 救砖。"
 tags:
     - 路由器
     - 刷机

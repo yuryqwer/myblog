@@ -2,6 +2,7 @@
 date: "2025-11-27T00:00:00+08:00"
 toc: true
 title: "树莓派 5 搭建容器环境"
+description: "记录在树莓派 5（Raspberry Pi OS）上搭建容器环境的完整过程，包括 sudo 免密、国内源加速、安装 Docker 与 k3s 等步骤。"
 tags:
     - 树莓派
     - 容器

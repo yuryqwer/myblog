@@ -2,6 +2,7 @@
 date: "2025-03-08T00:00:00+08:00"
 toc: true
 title: "Go 语言开发个人博客网站"
+description: "从零开始，基于 Go 标准库 net/http 与 goldmark、不依赖任何框架开发个人博客网站，记录路由设计、模板渲染、Markdown 解析、中间件与部署的完整过程。"
 tags:
     - Golang
     - 博客

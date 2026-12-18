@@ -3,6 +3,7 @@ date: '2026-05-02T19:54:25+08:00'
 draft: false
 toc: true
 title: '我买了一台 Macbook Neo'
+description: '记录给新买的 Macbook Neo 做配置的过程，包括触控板、电池充电上限、程序坞与菜单栏，以及 Oh My Zsh、Command Line Tools、Homebrew 等终端工具。'
 tags:
     - Macbook Neo
     - 配置macbook

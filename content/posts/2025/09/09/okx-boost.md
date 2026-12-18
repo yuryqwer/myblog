@@ -2,6 +2,7 @@
 date: "2025-09-09T00:00:00+08:00"
 toc: true
 title: "欧易 OKX Boost 刷分指南"
+description: "欧易 OKX Boost 通过统计 DEX 交易量和钱包余额计算积分发放空投。本文详解交易量与余额的计算规则、单钱包与多钱包的利润最大化策略，以及前两期 X Launch 活动分析。"
 tags:
     - 币圈
     - 欧易
