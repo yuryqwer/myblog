@@ -131,3 +131,34 @@ a.lightgallery:focus {
   padding: 2px 6px;
   border-radius: 3px;
 }
+
+/* -------- 列表页：日期后的标签 -------- */
+.list-item .tag-links {
+  margin-left: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--color-text-muted, #666);
+}
+
+.list-item .tag-links a {
+  text-underline-offset: 3px;
+}
+
+.list-item .tag-sep {
+  margin: 0 0.35rem;
+  opacity: 0.5;
+  color: var(--color-text-muted, #666);
+}
+
+/* -------- 图标：线性 SVG，跟随文字颜色 -------- */
+.list-item .ico {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.3rem;
+  vertical-align: -0.15em;    /* 光学对齐基线 */
+  fill: none;
+  stroke: currentColor;        /* ← 跟随父元素颜色，dark mode 自动正确 */
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

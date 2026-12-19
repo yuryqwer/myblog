@@ -10,7 +10,26 @@
     {{ range $paginator.Pages }}
     <section class="list-item">
         <h1 class="title"><a href="{{ .RelPermalink }}">{{.Title}}</a></h1>
-        <time>{{ dateFormat "2006年1月2日" .Date }}{{ if .Draft }} <span class="draft-label">草稿</span> {{ end }}</time>
+        <time>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+            </svg>
+            {{- dateFormat "2006年1月2日" .Date -}}{{ if .Draft }}
+            <span class="draft-label">草稿</span>
+            {{ end }}
+        </time>
+        {{- with .GetTerms "tags" }}
+        <span class="tag-links"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                <line x1="7" y1="7" x2="7.01" y2="7" />
+            </svg>
+            {{- range $i, $t := . -}}
+            {{- if $i }}<span class="tag-sep">·</span>{{ end -}}
+            <a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>
+            {{- end }}
+        </span>
+        {{- end }}
         <br>{{ template "partials/pagedescription.html" . }}
         <a class="readmore" href="{{ .RelPermalink }}">阅读全文 ⟶</a>
     </section>
